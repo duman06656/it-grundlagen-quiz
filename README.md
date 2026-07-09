@@ -20,4 +20,4 @@ python main.py
 Die Änderungen wurden über Git versioniert.
 
 ## Autor
-<Ömer>
+<Name>
