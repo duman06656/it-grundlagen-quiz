@@ -9,7 +9,8 @@
 # python main.py
 # oder:
 # python3 main.py
-
+# Test
+# Test 2
 
 def frage_stellen(frage):
     """Stellt eine einzelne Frage und gibt 1 Punkt bei richtiger Antwort zurueck."""
@@ -67,27 +68,6 @@ def fragen_netzwerk():
             "a"
         ],
         # Fuegen Sie unter dieser Zeile Ihre eigenen Fragen ein.
-        [
-            "Welche Geraete verbinden verschiedene Netzwerke miteinander?",
-            "Router",
-            "Monitor",
-            "Drucker",
-            "a"
-        ],
-        [
-            "Welches Protokoll wird fuer Webseiten verwendet?",
-            "FTP",
-            "HTTP",
-            "BIOS",
-            "b"
-        ],
-        [
-            "Wofuer steht LAN?",
-            "Local Area Network",
-            "Long Access Node",
-            "Linked Admin Network",
-            "a"
-        ],
     ]
 
     return fragen
@@ -110,7 +90,7 @@ def fragen_hardware():
         ],
         # Fuegen Sie unter dieser Zeile Ihre eigenen Fragen ein.
         [
-            "Welche Komponente fuehrt Berechnungen aus?",
+            "Welche Komponente führt Berechnungen aus?",
             "CPU",
             "SSD",
             "Netzteil",
@@ -124,7 +104,7 @@ def fragen_hardware():
             "b"
         ],
         [
-            "Wofuer wird eine Grafikkarte verwendet?",
+            "Wofür wird eine Grafikkarte verwendet?",
             "Zur Bildberechnung",
             "Zur Internetverbindung",
             "Zum Drucken",
@@ -151,27 +131,6 @@ def fragen_betriebssysteme():
             "a"
         ],
         # Fuegen Sie unter dieser Zeile Ihre eigenen Fragen ein.
-        [
-            "Welches Betriebssystem entwickelt Microsoft?",
-            "Ubuntu",
-            "Windows",
-            "macOS",
-            "b"
-        ],
-        [
-            "Welche Aufgabe hat der Dateimanager?",
-            "Dateien und Ordner verwalten",
-            "CPU uebertakten",
-            "Passwoerter erzeugen",
-            "a"
-        ],
-        [
-            "Was passiert beim Hochfahren eines Computers?",
-            "Das Betriebssystem wird geladen",
-            "Der Arbeitsspeicher wird geloescht",
-            "Die Festplatte formatiert",
-            "a"
-        ],
     ]
 
     return fragen
@@ -193,28 +152,6 @@ def fragen_sicherheit():
             "c"
         ],
         # Fuegen Sie unter dieser Zeile Ihre eigenen Fragen ein.
-
-        [
-            "Was ist ein typisches Merkmal von Phishing-E-Mails?",
-            "Sie fordern dringend zur Eingabe von Zugangsdaten auf einer verlinkten Seite auf.",
-            "Sie kommen ausschliesslich vom eigenen Arbeitgeber.",
-            "Sie enthalten niemals Links oder Anhänge.",
-            "a"
-        ],
-        [
-            "Welche Aufgabe hat eine Firewall?",
-            "Sie erstellt automatisch Backups aller Dateien.",
-            "Sie überwacht und filtert den Netzwerkverkehr nach festgelegten Regeln.",
-            "Sie verschlüsselt die Festplatte vollständig.",
-            "b"
-        ],
-        [
-            "Was bewirkt die Zwei-Faktor-Authentifizierung (2FA)?",
-            "Sie ersetzt das Passwort vollständig z.b durch einen Fingerabdruck-Scan.",
-            "Sie sichert den Zugang zusätzlich durch einen zweiten, unabhängigen Faktor.",
-            "Sie deaktiviert automatisch alle Firewalls im Netzwerk.",
-            "b"
-        ],
     ]
 
     return fragen
@@ -236,27 +173,6 @@ def fragen_git():
             "a"
         ],
         # Fuegen Sie unter dieser Zeile Ihre eigenen Fragen ein.
-        [
-            "Welcher Befehl zeigt den aktuellen Status eines Git-Repositories?",
-            "git status",
-            "git start",
-            "git info",
-            "a"
-        ],
-        [
-            "Wofuer dient git push?",
-            "Zum Hochladen lokaler Commits zu GitHub",
-            "Zum Loeschen eines Branches",
-            "Zum Installieren von Python",
-            "a"
-        ],
-        [
-            "Was ist ein Branch?",
-            "Eine getrennte Entwicklungslinie",
-            "Ein Fehler im Code",
-            "Eine Programmiersprache",
-            "a"
-        ],
     ]
 
     return fragen
