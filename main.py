@@ -153,7 +153,7 @@ def fragen_betriebssysteme():
         # Fuegen Sie unter dieser Zeile Ihre eigenen Fragen ein.
         [
             "Welches Betriebssystem entwickelt Microsoft?",
-            "Ubuntu",
+            "Linux",
             "Windows",
             "macOS",
             "b"
