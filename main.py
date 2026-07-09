@@ -52,37 +52,38 @@ def quiz_starten(thema, fragen):
 
 
 # ============================================================
-# ARBEITSBEREICH PERSON 1: NETZWERK
-# Bearbeiten Sie nur diesen Bereich.
-# Ergaenzen Sie mindestens drei eigene Fragen.
+# ARBEITSBEREICH Max: NETZWERK
 # ============================================================
 
 def fragen_netzwerk():
     fragen = [
+        #Frage 1
         [
             "Welche Aufgabe hat eine IP-Adresse?",
-            "Sie identifiziert ein Geraet in einem Netzwerk.",
-            "Sie verschluesselt automatisch alle Dateien.",
+            "Sie identifiziert ein Gerät in einem Netzwerk.",
+            "Sie verschlüsselt automatisch alle Dateien.",
             "Sie ersetzt das Betriebssystem.",
             "a"
         ],
-        # Fuegen Sie unter dieser Zeile Ihre eigenen Fragen ein.
+        # Frage 2
         [
-            "Welche Geraete verbinden verschiedene Netzwerke miteinander?",
+            "Welche Geräte verbinden verschiedene Netzwerke miteinander?",
             "Router",
             "Monitor",
             "Drucker",
             "a"
         ],
+        # Frage 3
         [
-            "Welches Protokoll wird fuer Webseiten verwendet?",
+            "Welches Protokoll wird für Webseiten verwendet?",
             "FTP",
             "HTTP",
             "BIOS",
             "b"
         ],
+        #Frage 4
         [
-            "Wofuer steht LAN?",
+            "Wofür steht LAN?",
             "Local Area Network",
             "Long Access Node",
             "Linked Admin Network",
